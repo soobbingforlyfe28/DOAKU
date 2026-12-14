@@ -1,5 +1,5 @@
 /* Doaku service worker: baca offline. Naikkan VERSION jika ingin memaksa pembaruan cache. */
-var VERSION = "doaku-v2";
+var VERSION = "doaku-v3";
 var CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function (e) {
